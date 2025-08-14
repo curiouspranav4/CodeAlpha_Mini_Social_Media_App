@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SocialApp - Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Sidebar Navigation (Only ONE with this ID) -->
+  <div id="side-nav" class="side-nav hidden">
+    <button class="close-btn" onclick="toggleSideNav()">×</button>
+    <ul>
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="profile.html">👤 Profile</a></li>
+      <li><a href="profile.html#user-posts">📝 My Posts</a></li>
+      <li><a href="#" onclick="openForm()">🔐 Change Password</a></li>
+      <li><a href="#" onclick="logout()">🚪 Logout</a></li>
+    </ul>
+    
+  </div>
+
+  <!-- Header -->
+  <header id="main-header"></header>
+  
+
+  <!-- Main content -->
+  <main>
+    <div class="create-post-wrapper">
+      <button id="create-post-btn" style="border-radius: 10px;">+ Create</button>
+      <form id="create-post-form" class="hidden" enctype="multipart/form-data">
+        <textarea placeholder="Write something..." name="text" required></textarea>
+        <input type="file" name="image" accept="image/*" />
+        <button type="submit">Post</button>
+      </form>
+    </div>
+
+    <div id="posts-container"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="main-footer"></footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/posts.js"></script>
+</body>
+</html>

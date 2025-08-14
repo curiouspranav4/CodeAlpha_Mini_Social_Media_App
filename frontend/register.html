@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Register - Social App</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Sidebar Navigation -->
+<div id="side-nav" class="side-nav hidden">
+  <button class="close-btn" onclick="toggleSideNav()">×</button>
+  <ul>
+    <li><a href="index.html">🏠 Home</a></li>
+    <li><a href="profile.html">👤 Profile</a></li>
+    <li><a href="#">📝 My Posts</a></li>
+    <li><a href="#">🔐 Change Password</a></li>
+    <li><a href="#" onclick="logout()">🚪 Logout</a></li>
+  </ul>
+</div>
+
+    <header id="main-header"></header>
+
+    <main class="auth-page">
+      <h2>Register</h2>
+      <form id="register-form">
+        <input type="text" name="username" placeholder="Username" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <input
+          type="password"
+          name="password"
+          placeholder="Password"
+          required
+        />
+        <input
+          type="password"
+          name="confirmPassword"
+          placeholder="Confirm Password"
+          required
+        />
+        <button type="submit">Register</button>
+      </form>
+
+      <p><a href="login.html">Already have an account? Login</a></p>
+    </main>
+
+    <footer id="main-footer"></footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

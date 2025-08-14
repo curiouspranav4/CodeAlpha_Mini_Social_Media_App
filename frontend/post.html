@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Post Detail - Social App</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Sidebar Navigation -->
+<div id="side-nav" class="side-nav hidden">
+  <button class="close-btn" onclick="toggleSideNav()">×</button>
+  <ul>
+    <li><a href="index.html">🏠 Home</a></li>
+    <li><a href="profile.html">👤 Profile</a></li>
+    <li><a href="#">📝 My Posts</a></li>
+    <li><a href="#">🔐 Change Password</a></li>
+    <li><a href="#" onclick="logout()">🚪 Logout</a></li>
+  </ul>
+</div>
+
+    <header id="main-header"></header>
+
+    <main class="post-detail-page">
+      <section id="single-post"></section>
+      <section id="comments-section">
+        <h3>Comments</h3>
+        <div id="comment-list"></div>
+        <form id="comment-form">
+          <textarea
+            id="comment-text"
+            placeholder="Add a comment..."
+            required
+          ></textarea>
+          <button type="submit">Comment</button>
+        </form>
+      </section>
+    </main>
+
+    <footer id="main-footer"></footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/postDetail.js"></script>
+  </body>
+</html>
